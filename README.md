@@ -8,7 +8,7 @@ A simple study timer. Plan your study session, set time for each task, and the a
 
 Open the link on your phone, tap Download, then install the file. If Android asks, allow "install unknown apps".
 
-If you already have an older StudySprint on your phone, uninstall it first, otherwise the install will fail.
+
 
 ## What you can do
 
